@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+.navbar {
+  background-color: #e63946;
+  padding: 16px 24px;
+}
+
+.navbar-logo {
+  color: white;
+  text-decoration: none;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+h1 {
+  margin-bottom: 16px;
+  font-size: 1.8rem;
+}
+
+.input-recherche {
+  width: 100%;
+  max-width: 400px;
+  padding: 10px 14px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  margin-bottom: 24px;
+}
+
+.input-recherche:focus {
+  outline: none;
+  border-color: #e63946;
+}
+
+.message {
+  font-size: 1.1rem;
+  padding: 40px 0;
+  text-align: center;
+}
+
+.erreur {
+  color: red;
+}
+
+.favoris-info {
+  margin-bottom: 16px;
+  color: #666;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 12px;
+}
+
+.card-body h3 {
+  font-size: 0.95rem;
+  margin-bottom: 4px;
+}
+
+.card-category {
+  color: #888;
+  font-size: 0.82rem;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #e63946;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.88rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #c1121f;
+}
+
+.btn-favori {
+  margin-top: 8px;
+  background: #fff;
+  border: 2px solid #e63946;
+  color: #e63946;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.btn-favori.actif {
+  background-color: #e63946;
+  color: white;
+}
+.detail {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.detail h1 {
+  margin: 20px 0 8px;
+}
+
+.categorie {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.detail-img {
+  width: 100%;
+  max-height: 380px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 24px;
+}
+
+.detail h2 {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+.instructions {
+  line-height: 1.7;
+  white-space: pre-line;
+  margin-bottom: 24px;
+  color: #444;
+}
+
+.retour {
+  margin-bottom: 8px;
+}
